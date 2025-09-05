@@ -1,0 +1,7 @@
+# wdd131echo "# wdd131" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Unity-santana/wdd131.git
+git push -u origin main
